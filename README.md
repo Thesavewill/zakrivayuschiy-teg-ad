@@ -1,1 +1,1 @@
-https://github.com/Thesavewill/zakrivayuschiy-teg-ad
+https://thesavewill.github.io/zakrivayuschiy-teg-ad/
